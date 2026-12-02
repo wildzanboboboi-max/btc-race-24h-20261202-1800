@@ -1,0 +1,8 @@
+kit/
+*-kit/
+kit.zip
+kit.tar.gz
+requirements.json
+.video-work/
+node_modules/
+__pycache__/
